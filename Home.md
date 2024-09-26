@@ -182,3 +182,13 @@ for the current session to allow the script to run. For example: PowerShell.exe 
 metricbeat.ps1.
 
 For other operating systems, go to the [Beats download](https://www.elastic.co/downloads/beats) page.
+
+### Ship system metrics to Elasticsearch
+
+Metricbeat provides pre-built modules that you can use to rapidly implement and deploy a system monitoring solution, complete with sample dashboards and data visualizations, in about 5 minutes.
+
+In this section, you learn how to run the system module to collect metrics from the operating system and services running on your server. The system module collects system-level metrics, such as CPU usage, memory, file system, disk IO, and network IO statistics, as well as top-like statistics for every process running on your system.
+
+#### Before you begin: Verify that Elasticsearch and Kibana are running and that Elasticsearch is ready to receive data from Metricbeat.
+
+To set up the system module and start collecting system metrics:

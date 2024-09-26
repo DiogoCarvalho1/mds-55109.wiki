@@ -150,3 +150,35 @@ To learn more about installing and configuring other Beats, see the Getting Star
 |[Metricbeat](https://www.elastic.co/guide/en/beats/metricbeat/6.6/metricbeat-getting-started.html)|Metrics|
 |[Packetbeat](https://www.elastic.co/guide/en/beats/packetbeat/6.6/packetbeat-getting-started.html)|Network traffic|
 |[Winlogbeat](https://www.elastic.co/guide/en/beats/winlogbeat/6.6/winlogbeat-getting-started.html)|Windows event logs|
+### Install Metricbeat
+To download and install Metricbeat, open a terminal window and use the commands that work with your system:
+
+#### deb:
+
+curl -L -O https://artifacts.elastic.co/downloads/beats/metricbeat/metricbeat-6.6.0-amd64.deb
+sudo dpkg -i metricbeat-6.6.0-amd64.deb
+
+#### rpm:
+
+curl -L -O https://artifacts.elastic.co/downloads/beats/metricbeat/metricbeat-6.6.0-x86_64.rpm
+sudo rpm -vi metricbeat-6.6.0-x86_64.rpm
+
+#### mac:
+
+curl -L -O https://artifacts.elastic.co/downloads/beats/metricbeat/metricbeat-6.6.0-darwin-x86_64.tar.gz
+tar xzvf metricbeat-6.6.0-darwin-x86_64.tar.gz
+
+#### win:
+
+1. Download the Metricbeat Windows zip file from the [Metricbeat download](https://www.elastic.co/downloads/beats/metricbeat)page.
+2. Extract the contents of the zip file into C:\Program Files.
+3. Rename the metricbeat-6.6.0-windows directory to Metricbeat.
+4. Open a PowerShell prompt as an Administrator (right-click the PowerShell icon and select Run As Administrator).
+5. From the PowerShell prompt, run the following commands to install Metricbeat as a Windows service:
+PS > cd 'C:\Program Files\Metricbeat'
+PS C:\Program Files\Metricbeat> .\install-service-metricbeat.ps1
+If script execution is disabled on your system, set the execution policy 
+for the current session to allow the script to run. For example: PowerShell.exe -ExecutionPolicy UnRestricted -File .\install-service- 
+metricbeat.ps1.
+
+For other operating systems, go to the [Beats download](https://www.elastic.co/downloads/beats) page.
